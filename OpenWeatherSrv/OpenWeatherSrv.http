@@ -1,0 +1,6 @@
+@OpenWeatherSrv_HostAddress = http://localhost:5187
+
+GET {{OpenWeatherSrv_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
